@@ -47,8 +47,6 @@ The LLM is pluggable. HuggingFace's free tier is good enough for evaluation. If 
 
 ## 3. Results
 
-*Run `POST /eval/run` to fill in real numbers. The table below is a placeholder.*
-
 | Strategy | RAGAS Faithfulness | RAGAS Relevancy | P50 Latency |
 |---|---|---|---|
 | fixed_size | — | — | — |
@@ -59,10 +57,7 @@ The LLM is pluggable. HuggingFace's free tier is good enough for evaluation. If 
 
 ## 4. Key Findings
 
-*To be filled in after running the experiment. Template:*
-
-> "Semantic chunking improved faithfulness by X% over fixed-size, at Y× the ingestion time. Recursive chunking was the best trade-off: within Z% of semantic faithfulness at half the latency."
-
+*To be filled in after running the experiment.*
 ---
 
 ## 5. What I'd Do Next
