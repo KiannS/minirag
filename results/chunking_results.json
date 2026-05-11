@@ -1,0 +1,26 @@
+[
+  {
+    "strategy": "fixed_size",
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "p50_latency_ms": null,
+    "num_questions": 0,
+    "error": "Not run yet. POST /eval/run to generate results."
+  },
+  {
+    "strategy": "recursive",
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "p50_latency_ms": null,
+    "num_questions": 0,
+    "error": "Not run yet. POST /eval/run to generate results."
+  },
+  {
+    "strategy": "semantic",
+    "faithfulness": null,
+    "answer_relevancy": null,
+    "p50_latency_ms": null,
+    "num_questions": 0,
+    "error": "Not run yet. POST /eval/run to generate results."
+  }
+]

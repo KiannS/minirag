@@ -1,0 +1,102 @@
+[
+  {
+    "question": "What is the main topic of this document?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What are the key findings described?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "Who are the authors or contributors mentioned?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What methodology was used?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What were the main conclusions?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What datasets or sources were referenced?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What limitations are acknowledged?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What future work is suggested?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What technical terms are defined?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What numerical results or statistics are reported?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What problem does this work address?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "How does this compare to prior work?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What tools or frameworks are used?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What is the abstract or summary?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What evaluation metrics were used?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What are the main contributions of this work?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What baseline was compared against?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What is the proposed approach in one sentence?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What experiment setup was used?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What were the training details?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What hyperparameters are mentioned?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What is the performance on the test set?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What ablation studies were conducted?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What related work is cited?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  },
+  {
+    "question": "What are the ethical considerations mentioned?",
+    "ground_truth": "Replace this with the actual answer from your document."
+  }
+]
